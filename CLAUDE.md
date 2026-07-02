@@ -2,6 +2,10 @@
 
 AI-powered wiki generator for code repositories, packaged as an Agent Skills plugin. See `README.md` for commands and `.please/INDEX.md` for the workspace map.
 
+## Commit Convention (plugin surface)
+
+Markdown under `agents/`, `commands/`, and `skills/` IS the plugin's product code, not documentation. Changes there must be committed as `feat:` or `fix:` (never `docs:`) so release-please bumps the plugin version in `.claude-plugin/plugin.json`. Reserve `docs:` for repo docs like `README.md`, `ARCHITECTURE.md`, `CHANGELOG.md`.
+
 <!-- please:knowledge v1 -->
 ## Project Knowledge
 
