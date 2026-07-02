@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.0](https://github.com/chatbot-pf/deep-wiki/compare/v2.3.0...v2.4.0) (2026-07-02)
+
+
+### Miscellaneous Chores
+
+* force release 2.4.0 and document plugin commit-type rule ([#11](https://github.com/chatbot-pf/deep-wiki/issues/11)) ([2a9bc4a](https://github.com/chatbot-pf/deep-wiki/commit/2a9bc4ad7cc85b9811b9b1c66ce595de22c580a7))
+
 ## [2.3.0](https://github.com/chatbot-pf/deep-wiki/compare/v2.2.0...v2.3.0) (2026-06-25)
 
 
