@@ -1,0 +1,19 @@
+CLAUDE.md
+  s_8ef0b440c641d1::t_0c94d258f15736 5-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "2a9bc4ad7cc85b9811b9b1c66ce595de22c580a7",
+  "prompts": {},
+  "sessions": {
+    "s_8ef0b440c641d1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "49df5b92-3d34-4647-bd67-9f032fbc37cb",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Minsu Lee <minsu.lee@passionfactory.ai>"
+    }
+  }
+}
