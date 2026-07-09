@@ -3,7 +3,7 @@ description: Generate AGENTS.md files for pertinent repository folders — only 
 disable-model-invocation: true
 ---
 
-# Deep Wiki: Generate AGENTS.md Files
+# Memex: Generate AGENTS.md Files
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The full procedure lives in the `wiki-agents-md` skill, which is the single source of truth and the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 

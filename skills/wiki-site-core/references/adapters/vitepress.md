@@ -2,7 +2,7 @@
 
 The reference adapter — VitePress expressed against the contract like any other tool, with no privileged path through the core. It declares the manifest below and owns the VitePress-specific delta; everything else comes from `core-packaging.md`.
 
-**Regression bar (FR-007):** the VitePress build implementation is unchanged. The full, authoritative build code (`config.mts`, `theme/index.ts`, `custom.css`, `package.json`, the three-layer Mermaid dark fix, the click-to-zoom SVG overlay, focus mode) lives in [`skills/wiki-vitepress/references/vitepress-build.md`](../../../../wiki-vitepress/references/vitepress-build.md) and is consumed as-is. This adapter is a manifest + classification layer over that code, so `/deep-wiki:build` with no `--tool` produces a byte-for-byte equivalent site.
+**Regression bar (FR-007):** the VitePress build implementation is unchanged. The full, authoritative build code (`config.mts`, `theme/index.ts`, `custom.css`, `package.json`, the three-layer Mermaid dark fix, the click-to-zoom SVG overlay, focus mode) lives in [`skills/wiki-vitepress/references/vitepress-build.md`](../../../../wiki-vitepress/references/vitepress-build.md) and is consumed as-is. This adapter is a manifest + classification layer over that code, so `/memex:build` with no `--tool` produces a byte-for-byte equivalent site.
 
 ## Manifest
 

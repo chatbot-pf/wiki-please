@@ -3,7 +3,7 @@ description: Generate a Node.js build script that converts the generated wiki Ma
 disable-model-invocation: true
 ---
 
-# Deep Wiki: Azure DevOps Wiki Export
+# Memex: Azure DevOps Wiki Export
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The full procedure lives in the `wiki-ado-convert` skill, which is the single source of truth and the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 

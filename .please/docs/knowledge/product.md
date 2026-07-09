@@ -2,9 +2,9 @@
 
 ## What this is
 
-**deep-wiki** is an AI-powered wiki generator for code repositories, packaged as an Agent Skills plugin (GitHub Copilot CLI / Claude Code, and other Agent Skills runtimes such as Codex and Antigravity). It turns any codebase into comprehensive, structured, Mermaid-rich documentation — with dark-mode static sites, audience-tailored onboarding guides, changelogs, and deep research — all grounded in source-linked citations.
+**memex** is an AI-powered wiki generator for code repositories, packaged as an Agent Skills plugin (GitHub Copilot CLI / Claude Code, and other Agent Skills runtimes such as Codex and Antigravity). It turns any codebase into comprehensive, structured, Mermaid-rich documentation — with dark-mode static sites, audience-tailored onboarding guides, changelogs, and deep research — all grounded in source-linked citations.
 
-It is a fork of the `deep-wiki` plugin from [microsoft/skills](https://github.com/microsoft/skills), distilled from the prompt architectures of OpenDeepWiki and deepwiki-open. Licensed MIT.
+It takes the `deep-wiki` plugin from [microsoft/skills](https://github.com/microsoft/skills) as prior art (참고), distilled from the prompt architectures of OpenDeepWiki, deepwiki-open, langchain-ai/openwiki, and vercel-labs/openwiki. Licensed MIT.
 
 ## Target users
 

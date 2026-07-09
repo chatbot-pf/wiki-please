@@ -3,7 +3,7 @@ description: Generate only the hierarchical wiki structure (table of contents) a
 disable-model-invocation: true
 ---
 
-# Deep Wiki: Catalogue Generation
+# Memex: Catalogue Generation
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The full procedure lives in the `wiki-architect` skill, which is the single source of truth and the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 

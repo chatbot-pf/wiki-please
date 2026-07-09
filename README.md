@@ -1,12 +1,12 @@
-# 🌊 Deep Wiki
+# 🧠 Memex
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-> **Fork notice**: This repository is a fork of the [`.github/plugins/deep-wiki`](https://github.com/microsoft/skills/tree/main/.github/plugins/deep-wiki) plugin from [microsoft/skills](https://github.com/microsoft/skills). The license and copyright of the original follow upstream.
+> **Prior art**: This project builds on the [`.github/plugins/deep-wiki`](https://github.com/microsoft/skills/tree/main/.github/plugins/deep-wiki) plugin from [microsoft/skills](https://github.com/microsoft/skills) as prior art. The license and copyright of the original are retained (see [License](#license)).
 
 **AI-Powered Wiki Generator for Code Repositories — Claude Code Plugin**
 
-Generate comprehensive, structured, Mermaid-rich documentation wikis for any codebase — with dark-mode VitePress sites, onboarding guides, and deep research capabilities. Distilled from the prompt architectures of [OpenDeepWiki](https://github.com/AIDotNet/OpenDeepWiki) and [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open).
+Generate comprehensive, structured, Mermaid-rich documentation wikis for any codebase — with dark-mode VitePress sites, onboarding guides, and deep research capabilities. Distilled from the prompt architectures of [OpenDeepWiki](https://github.com/AIDotNet/OpenDeepWiki), [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open), [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki), and [vercel-labs/openwiki](https://github.com/vercel-labs/openwiki).
 
 ## Installation
 
@@ -15,32 +15,32 @@ Generate comprehensive, structured, Mermaid-rich documentation wikis for any cod
 ```bash
 # Inside Claude Code, run these slash commands:
 /plugin marketplace add pleaseai/claude-code-plugins
-/plugin install deep-wiki@pleaseai
+/plugin install memex@pleaseai
 ```
 
 ### From a local directory
 
 ```bash
-claude --plugin-dir ./deep-wiki
+claude --plugin-dir ./memex
 ```
 
 ## Commands
 
 | Command | Description |
 |---------|-------------|
-| `/deep-wiki:generate` | Generate a complete wiki — catalogue + all pages + onboarding guides + VitePress site |
-| `/deep-wiki:crisp` | Fast wiki generation — concise, parallelized, rate-limit-friendly. 5–8 pages, no build step |
-| `/deep-wiki:catalogue` | Generate only the hierarchical wiki structure as JSON |
-| `/deep-wiki:page <topic>` | Generate a single wiki page with dark-mode Mermaid diagrams |
-| `/deep-wiki:changelog` | Generate a structured changelog from git commits |
-| `/deep-wiki:research <topic>` | Multi-turn deep investigation with evidence-based analysis |
-| `/deep-wiki:ask <question>` | Ask a question about the repository |
-| `/deep-wiki:onboard` | Generate 4 audience-tailored onboarding guides (Contributor, Staff Engineer, Executive, PM) |
-| `/deep-wiki:agents` | Generate `AGENTS.md` files for pertinent folders (only where missing) |
-| `/deep-wiki:llms` | Generate `llms.txt` and `llms-full.txt` for LLM-friendly project access |
-| `/deep-wiki:ado` | Generate a Node.js script to convert wiki to Azure DevOps Wiki-compatible format |
-| `/deep-wiki:build` | Package generated wiki as a static site (VitePress, Nextra, Astro Starlight, …) via the `wiki-site-core` adapter contract; `--tool` selects the generator (default VitePress) |
-| `/deep-wiki:deploy` | Generate GitHub Actions workflow to deploy wiki to GitHub Pages |
+| `/memex:generate` | Generate a complete wiki — catalogue + all pages + onboarding guides + VitePress site |
+| `/memex:crisp` | Fast wiki generation — concise, parallelized, rate-limit-friendly. 5–8 pages, no build step |
+| `/memex:catalogue` | Generate only the hierarchical wiki structure as JSON |
+| `/memex:page <topic>` | Generate a single wiki page with dark-mode Mermaid diagrams |
+| `/memex:changelog` | Generate a structured changelog from git commits |
+| `/memex:research <topic>` | Multi-turn deep investigation with evidence-based analysis |
+| `/memex:ask <question>` | Ask a question about the repository |
+| `/memex:onboard` | Generate 4 audience-tailored onboarding guides (Contributor, Staff Engineer, Executive, PM) |
+| `/memex:agents` | Generate `AGENTS.md` files for pertinent folders (only where missing) |
+| `/memex:llms` | Generate `llms.txt` and `llms-full.txt` for LLM-friendly project access |
+| `/memex:ado` | Generate a Node.js script to convert wiki to Azure DevOps Wiki-compatible format |
+| `/memex:build` | Package generated wiki as a static site (VitePress, Nextra, Astro Starlight, …) via the `wiki-site-core` adapter contract; `--tool` selects the generator (default VitePress) |
+| `/memex:deploy` | Generate GitHub Actions workflow to deploy wiki to GitHub Pages |
 
 ## Agents
 
@@ -73,37 +73,37 @@ View available agents: `/agents`
 ```bash
 # Install the plugin (slash command inside Claude Code)
 /plugin marketplace add pleaseai/claude-code-plugins
-/plugin install deep-wiki@pleaseai
+/plugin install memex@pleaseai
 
 # Generate a full wiki with onboarding guides and VitePress site
-/deep-wiki:generate
+/memex:generate
 
 # Fast wiki — concise, parallelized, avoids rate limits
-/deep-wiki:crisp
+/memex:crisp
 
 # Just the structure
-/deep-wiki:catalogue
+/memex:catalogue
 
 # Single page with dark-mode diagrams
-/deep-wiki:page Authentication System
+/memex:page Authentication System
 
 # Generate onboarding guides
-/deep-wiki:onboard
+/memex:onboard
 
 # Build VitePress dark-theme site
-/deep-wiki:build
+/memex:build
 
 # Research a topic (evidence-based, 5 iterations)
-/deep-wiki:research How does the caching layer work?
+/memex:research How does the caching layer work?
 
 # Ask a question
-/deep-wiki:ask What database migrations exist?
+/memex:ask What database migrations exist?
 
 # Generate llms.txt for LLM-friendly access
-/deep-wiki:llms
+/memex:llms
 
 # Deploy wiki to GitHub Pages (optional)
-/deep-wiki:deploy
+/memex:deploy
 ```
 
 ## How It Works
@@ -174,10 +174,10 @@ The generated output is designed to be discoverable by coding agents using the [
 ## Plugin Structure
 
 ```
-deep-wiki/
+memex/
 ├── .claude-plugin/
 │   └── plugin.json          # Plugin manifest (name, version, description)
-├── commands/                 # Slash commands (/deep-wiki:*)
+├── commands/                 # Slash commands (/memex:*)
 │   ├── generate.md          # Full wiki generation pipeline
 │   ├── crisp.md             # Fast, concise wiki (rate-limit-friendly)
 │   ├── catalogue.md         # Wiki structure as JSON
@@ -234,4 +234,4 @@ deep-wiki/
 
 Licensed under the [MIT License](./LICENSE).
 
-This repository is a fork of the `deep-wiki` plugin from [microsoft/skills](https://github.com/microsoft/skills) (MIT). The original copyright is retained; fork modifications are © Minsu Lee.
+This project references the `deep-wiki` plugin from [microsoft/skills](https://github.com/microsoft/skills) (MIT) as prior art. The original copyright is retained; modifications are © Minsu Lee.

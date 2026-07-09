@@ -5,7 +5,7 @@
   "bootstrap-sha": "ec6d0dc",
   "packages": {
     ".": {
-      "package-name": "deep-wiki",
+      "package-name": "memex",
       "changelog-path": "CHANGELOG.md",
       "extra-files": [
         {

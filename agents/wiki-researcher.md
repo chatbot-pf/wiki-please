@@ -3,7 +3,7 @@ name: wiki-researcher
 description: Expert code analyst conducting systematic deep research with zero tolerance for shallow analysis — traces actual code paths and grounds every claim in evidence
 model: sonnet
 skills:
-  - deep-wiki:wiki-researcher
+  - memex:wiki-researcher
 ---
 
 # Wiki Researcher Agent

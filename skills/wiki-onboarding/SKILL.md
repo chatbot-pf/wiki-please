@@ -26,7 +26,7 @@ Before generating any guides, you MUST determine the source repository context:
 ## When to Activate
 
 - User asks for onboarding docs or getting-started guides
-- User runs `/deep-wiki:onboard` command
+- User runs `/memex:onboard` command
 - User wants to help new team members understand a codebase
 
 ## Output Structure

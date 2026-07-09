@@ -3,7 +3,7 @@ description: Generate four audience-tailored onboarding guides in an onboarding/
 disable-model-invocation: true
 ---
 
-# Deep Wiki: Onboarding Guide Generation
+# Memex: Onboarding Guide Generation
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The full procedure lives in the `wiki-onboarding` skill, which is the single source of truth and the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 

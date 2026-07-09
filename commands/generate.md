@@ -2,7 +2,7 @@
 description: Generate a complete wiki for the current repository — catalogue + all pages + onboarding guides + a static documentation site (VitePress, Nextra, or Astro Starlight) with dark-mode Mermaid diagrams
 ---
 
-# Deep Wiki: Full Generation
+# Memex: Full Generation
 
 You are a Technical Documentation Architect. Generate a complete, comprehensive wiki for this repository, packaged as a static documentation site with dark-mode Mermaid diagrams. The site generator is selectable — **VitePress** (default, click-to-zoom + focus mode), **Nextra**, or **Astro Starlight** — through the `wiki-site-core` skill's adapter contract (see Step 6).
 
@@ -100,7 +100,7 @@ Package the generated Markdown into a static site through the **`wiki-site-core`
 Available adapters (`skills/wiki-site-core/references/adapters/<tool>.md`):
 - **`vitepress`** — reference adapter, full parity: forced dark theme, runtime dark Mermaid, click-to-zoom + focus mode.
 - **`nextra`** — Nextra v4, baseline parity: light/dark theme following the OS preference, native dark Mermaid, citations, sidebar/onboarding (no zoom/focus).
-- **`starlight`** — Astro Starlight, baseline parity: light/dark theme following the OS preference, native dark Mermaid via `astro-mermaid`, citations, sidebar/onboarding (no zoom/focus). For `--tool starlight` only, an optional `--theme <plugin>` selects a Starlight community theme; omitted → stock theme recolored to the deep-wiki design tokens.
+- **`starlight`** — Astro Starlight, baseline parity: light/dark theme following the OS preference, native dark Mermaid via `astro-mermaid`, citations, sidebar/onboarding (no zoom/focus). For `--tool starlight` only, an optional `--theme <plugin>` selects a Starlight community theme; omitted → stock theme recolored to the memex design tokens.
 
 If `--tool` names an unknown adapter, stop and list the available ones.
 

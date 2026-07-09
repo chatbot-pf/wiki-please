@@ -58,7 +58,7 @@ flowchart TB
 **VitePress as reference adapter**
 
 - R6. VitePress is re-expressed as the reference adapter against the contract, with no privileged path through the core.
-- R7. Today's `/deep-wiki:build` output is behavior-identical after the refactor — same dark theme, dark Mermaid, click-to-zoom, focus mode, and structure. This is the regression bar and the honesty check on the core's neutrality.
+- R7. Today's `/memex:build` output is behavior-identical after the refactor — same dark theme, dark Mermaid, click-to-zoom, focus mode, and structure. This is the regression bar and the honesty check on the core's neutrality.
 
 **Second adapter and parity**
 
@@ -74,7 +74,7 @@ flowchart TB
 
 ## Acceptance Examples
 
-- AE1. **Covers R7.** Given an existing generated wiki, when a user runs `/deep-wiki:build` with no tool argument after the refactor, then the produced site is behavior-identical to the pre-refactor VitePress output (dark theme, dark Mermaid, click-to-zoom, focus mode, structure).
+- AE1. **Covers R7.** Given an existing generated wiki, when a user runs `/memex:build` with no tool argument after the refactor, then the produced site is behavior-identical to the pre-refactor VitePress output (dark theme, dark Mermaid, click-to-zoom, focus mode, structure).
 - AE2. **Covers R8, R5.** Given the same generated wiki, when a user builds with the Nextra adapter, then the site renders with the shared dark palette, Mermaid diagrams in dark mode via Nextra's native rendering, working source-citation links, and the onboarding-first sidebar — with no VitePress-specific Mermaid post-processing applied.
 - AE3. **Covers R9.** Given the Nextra adapter without click-to-zoom, when the site is built, then the build succeeds and the adapter's declared capabilities reflect that zoom/focus are absent — their absence is not a failure.
 - AE4. **Covers R10, R11.** Given a chosen non-default tool, when `deploy` runs, then the generated workflow uses that adapter's build command, output directory, and Node version from the manifest — not `wiki/.vitepress/dist` or `npm run build` by assumption.

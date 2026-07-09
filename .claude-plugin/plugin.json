@@ -1,13 +1,13 @@
 {
-  "name": "deep-wiki",
-  "description": "AI-powered wiki generator for code repositories. Generates comprehensive, Mermaid-rich documentation with dark-mode VitePress sites, onboarding guides, deep research, and source citations. Inspired by OpenDeepWiki and deepwiki-open.",
+  "name": "memex",
+  "description": "AI-powered wiki generator for code repositories. Generates comprehensive, Mermaid-rich documentation with dark-mode VitePress sites, onboarding guides, deep research, and source citations. Inspired by OpenDeepWiki, deepwiki-open, and openwiki (langchain-ai, vercel-labs).",
   "version": "2.4.0",
   "author": {
     "name": "Minsu Lee",
     "email": "minsu.lee@passionfactory.ai",
     "url": "https://github.com/amondnet"
   },
-  "homepage": "https://github.com/chatbot-pf/deep-wiki",
-  "repository": "https://github.com/chatbot-pf/deep-wiki",
+  "homepage": "https://github.com/chatbot-pf/memex",
+  "repository": "https://github.com/chatbot-pf/memex",
   "license": "MIT"
 }

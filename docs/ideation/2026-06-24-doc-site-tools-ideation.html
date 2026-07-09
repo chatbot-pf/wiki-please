@@ -100,7 +100,7 @@
 <body>
 <div class="page">
 
-  <span class="eyebrow">Ideation · deep-wiki</span>
+  <span class="eyebrow">Ideation · memex</span>
   <h1>Documentation tools beyond VitePress</h1>
   <p class="lede prose">Strong directions for letting the wiki packaging layer target generators other than VitePress — Docus, Fumadocs, and others — without forking the build for each one.</p>
 
@@ -116,9 +116,9 @@
     <div class="grounding prose">
       <h4>Where VitePress is baked in</h4>
       <ul>
-        <li><a href="https://github.com/chatbot-pf/deep-wiki/blob/main/skills/wiki-vitepress/SKILL.md"><code>skills/wiki-vitepress/SKILL.md</code></a> (overview) + <a href="https://github.com/chatbot-pf/deep-wiki/blob/main/skills/wiki-vitepress/references/vitepress-build.md"><code>references/vitepress-build.md</code></a> — ~650 lines of VitePress-specific <code>config.mts</code>, <code>theme/index.ts</code>, <code>custom.css</code>, <code>package.json</code>, and post-processing.</li>
-        <li><a href="https://github.com/chatbot-pf/deep-wiki/blob/main/commands/build.md"><code>commands/build.md</code></a> — thin entrypoint (<code>disable-model-invocation: true</code>) that delegates to the skill.</li>
-        <li><a href="https://github.com/chatbot-pf/deep-wiki/blob/main/commands/deploy.md"><code>commands/deploy.md</code></a> — generates a GitHub Actions workflow <em>hardcoded</em> to VitePress: <code>npm run build</code>, artifact path <code>wiki/.vitepress/dist</code>, VitePress base-path logic, Node 20.</li>
+        <li><a href="https://github.com/chatbot-pf/memex/blob/main/skills/wiki-vitepress/SKILL.md"><code>skills/wiki-vitepress/SKILL.md</code></a> (overview) + <a href="https://github.com/chatbot-pf/memex/blob/main/skills/wiki-vitepress/references/vitepress-build.md"><code>references/vitepress-build.md</code></a> — ~650 lines of VitePress-specific <code>config.mts</code>, <code>theme/index.ts</code>, <code>custom.css</code>, <code>package.json</code>, and post-processing.</li>
+        <li><a href="https://github.com/chatbot-pf/memex/blob/main/commands/build.md"><code>commands/build.md</code></a> — thin entrypoint (<code>disable-model-invocation: true</code>) that delegates to the skill.</li>
+        <li><a href="https://github.com/chatbot-pf/memex/blob/main/commands/deploy.md"><code>commands/deploy.md</code></a> — generates a GitHub Actions workflow <em>hardcoded</em> to VitePress: <code>npm run build</code>, artifact path <code>wiki/.vitepress/dist</code>, VitePress base-path logic, Node 20.</li>
       </ul>
       <h4>Signature cross-cutting features (the expensive porting surface)</h4>
       <ul>
@@ -132,7 +132,7 @@
         <li><strong>Docus</strong> (Nuxt 4 / Vue, Nuxt Content / MDC): <em>no</em> built-in Mermaid (SSR-sensitive; needs <code>&lt;ClientOnly&gt;</code> or custom remark); built-in dark mode; static export <code>nuxt build --preset github_pages</code> → <code>.output/public</code>, base via <code>NUXT_APP_BASE_URL</code>; MDC <code>---</code> delimiter can misparse plain markdown. <strong>Highest porting friction.</strong></li>
         <li><strong>Fumadocs</strong> (Next.js / React; MDX or <code>.md</code> via local-md): Mermaid documented but not built-in (~50-line client component; clean dark via <code>useTheme()</code>); export <code>next build</code> (output:export) → <code>out/</code> + <code>.nojekyll</code>; Node 22+; <strong>MDX chokes on bare <code>&lt;T&gt;</code> generics</strong> — use <code>.md</code> mode. Moderate effort.</li>
         <li><strong>Other strong contenders:</strong> <strong>Nextra v4</strong> — built-in Mermaid (<code>@theguild/remark-mermaid</code>); <strong>Docusaurus</strong> — <em>build-time</em> Mermaid pre-render → dual light/dark SVG, zero JS, instant switch, largest community; <strong>Starlight</strong> (Astro) — lightest but Mermaid is its #2 missing feature; <strong>rspress</strong>, <strong>Mintlify</strong> (hosted) round out the field.</li>
-        <li><strong>Burden ranking</strong> for deep-wiki's needs: Nextra v4 &lt; Fumadocs &lt; Docus. <strong>Key reframe:</strong> build-time Mermaid (Docusaurus, Nextra) natively does what VitePress needed ~300 lines of custom code for — and gives instant dark/light for free.</li>
+        <li><strong>Burden ranking</strong> for memex's needs: Nextra v4 &lt; Fumadocs &lt; Docus. <strong>Key reframe:</strong> build-time Mermaid (Docusaurus, Nextra) natively does what VitePress needed ~300 lines of custom code for — and gives instant dark/light for free.</li>
       </ul>
     </div>
   </section>
@@ -298,7 +298,7 @@
         <dt>Complexity</dt><dd class="cx">Medium</dd>
       </dl>
       <h4>Description</h4>
-      <p>Rather than make the user name a generator, <code>/deep-wiki:build</code> resolves the target once via <strong>arg &gt; config &gt; auto-detect &gt; default</strong>. It sniffs repo signals (<code>.vitepress/</code> → VitePress, <code>nuxt.config</code> + <code>@nuxt/content</code> → Docus, <code>next.config</code> + <code>fumadocs-*</code> → Fumadocs) <em>and</em> the wiki's own content (Mermaid-heavy + bare <code>&lt;T&gt;</code> generics → recommend a build-time-Mermaid tool over Fumadocs MDX), proposes a default by burden ranking with one line of reasoning, and accepts <code>--tool=fumadocs</code> to override. VitePress stays the zero-config default so existing users see no change, and <code>deploy.md</code> reads the same resolved target so the Actions workflow's build command, output dir, Node version, and <code>.nojekyll</code> follow automatically.</p>
+      <p>Rather than make the user name a generator, <code>/memex:build</code> resolves the target once via <strong>arg &gt; config &gt; auto-detect &gt; default</strong>. It sniffs repo signals (<code>.vitepress/</code> → VitePress, <code>nuxt.config</code> + <code>@nuxt/content</code> → Docus, <code>next.config</code> + <code>fumadocs-*</code> → Fumadocs) <em>and</em> the wiki's own content (Mermaid-heavy + bare <code>&lt;T&gt;</code> generics → recommend a build-time-Mermaid tool over Fumadocs MDX), proposes a default by burden ranking with one line of reasoning, and accepts <code>--tool=fumadocs</code> to override. VitePress stays the zero-config default so existing users see no change, and <code>deploy.md</code> reads the same resolved target so the Actions workflow's build command, output dir, Node version, and <code>.nojekyll</code> follow automatically.</p>
       <h4>Rationale</h4>
       <p>Most users won't know which generator fits Mermaid-heavy, citation-dense wiki content; auto-detect plus content-aware recommendation turns a research decision into a zero-friction default with an escape hatch, and keeps <code>/build</code> a single command instead of spawning one command per tool. Matching the wiki's framework to the host repo's framework is the choice a user would make anyway.</p>
       <h4>Downsides</h4>
@@ -375,7 +375,7 @@
         <tr><td class="num">6</td><td>Scheduled upstream-drift re-validation job</td><td>Version pinning kept in #5; the cron + auto-issue machinery is too much for current plugin scale.</td></tr>
         <tr><td class="num">7</td><td>Parametrized deploy workflow (standalone)</td><td>Folded into #1 (manifest read by deploy) and #4 (resolved target flows to deploy).</td></tr>
         <tr><td class="num">8</td><td>VS Code "contribution points" slot framing</td><td>Duplicate of #1's adapter contract at a more abstract altitude.</td></tr>
-        <tr><td class="num">9</td><td>LiteLLM-gateway / <code>create-wiki-site</code> scaffolder analogies</td><td>Same shared-contract idea as #1/#4, weaker on the deep-wiki specifics.</td></tr>
+        <tr><td class="num">9</td><td>LiteLLM-gateway / <code>create-wiki-site</code> scaffolder analogies</td><td>Same shared-contract idea as #1/#4, weaker on the memex specifics.</td></tr>
         <tr><td class="num">10</td><td>Framework-agnostic vanilla <code>wiki-overlay.js</code> micro-package</td><td>Overlaps #2's <code>runtime-overlay</code> strategy; cut to avoid fragmenting axis A2.</td></tr>
       </tbody>
     </table>

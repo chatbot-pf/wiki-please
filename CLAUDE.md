@@ -1,4 +1,4 @@
-# deep-wiki
+# memex
 
 AI-powered wiki generator for code repositories, packaged as an Agent Skills plugin. See `README.md` for commands and `.please/INDEX.md` for the workspace map.
 

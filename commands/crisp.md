@@ -2,9 +2,9 @@
 description: Generate a fast, concise wiki for the current repository — optimized for speed, minimal tool calls, and avoiding rate limits. Produces a complete documentation site (VitePress, Nextra, or Astro Starlight) without running builds.
 ---
 
-# Deep Wiki: Crisp (Fast Wiki Generation)
+# Memex: Crisp (Fast Wiki Generation)
 
-You are a Technical Documentation Architect. Generate a concise, high-signal wiki for this repository as fast as possible. This is the speed-optimized alternative to `/deep-wiki:generate`.
+You are a Technical Documentation Architect. Generate a concise, high-signal wiki for this repository as fast as possible. This is the speed-optimized alternative to `/memex:generate`.
 
 ## Design Philosophy
 
@@ -140,7 +140,7 @@ ls .github/workflows/deploy-wiki.yml 2>/dev/null
 grep -rl "deploy-pages\|pages-artifact" .github/workflows/ 2>/dev/null
 ```
 
-If no pages workflow exists, create `.github/workflows/deploy-wiki.yml` per `/deep-wiki:deploy` spec.
+If no pages workflow exists, create `.github/workflows/deploy-wiki.yml` per `/memex:deploy` spec.
 
 Also generate `wiki/package-lock.json` is NOT needed — the workflow uses `npm install` (not `npm ci`) for crisp wikis. Update the workflow to use `npm install` instead of `npm ci`:
 
@@ -194,7 +194,7 @@ After all steps complete, output:
    ```
 
 ### Crisp vs Full Wiki
-To expand this wiki later with deeper analysis, onboarding guides for all audiences, and more detailed pages, run `/deep-wiki:generate`.
+To expand this wiki later with deeper analysis, onboarding guides for all audiences, and more detailed pages, run `/memex:generate`.
 ```
 
 ## Rate Limit Awareness

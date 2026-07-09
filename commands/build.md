@@ -3,7 +3,7 @@ description: Package generated wiki pages into a static documentation site (Vite
 disable-model-invocation: true
 ---
 
-# Deep Wiki: Build Site
+# Memex: Build Site
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The procedure lives in the **`wiki-site-core`** skill (generator-neutral core + adapter contract) and its references — the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 
@@ -18,7 +18,7 @@ Resolve the target generator in this order, then load `wiki-site-core` + the cho
 
 Available adapters: `vitepress` (reference — full parity, click-to-zoom + focus mode), `nextra` (baseline parity — light/dark theme following the OS preference, native dark Mermaid, citations, sidebar/onboarding; no zoom/focus), and `starlight` (Astro Starlight, baseline parity — light/dark theme following the OS preference, native dark Mermaid via `astro-mermaid`, citations, sidebar/onboarding; no zoom/focus). If `--tool` names an unknown adapter, stop and list the available ones.
 
-**Starlight theme (`--theme <plugin>`, optional):** for `--tool starlight` only, an optional `--theme <plugin>` selects a Starlight community theme (see <https://starlight.astro.build/resources/themes/>). Omitted (default) → stock theme recolored to the deep-wiki design tokens, consistent with the other adapters. Given → that theme plugin owns the palette (e.g. `--theme starlight-theme-black`). The Starlight adapter's "Theme selection" section defines the resolution; ignored for other tools.
+**Starlight theme (`--theme <plugin>`, optional):** for `--tool starlight` only, an optional `--theme <plugin>` selects a Starlight community theme (see <https://starlight.astro.build/resources/themes/>). Omitted (default) → stock theme recolored to the memex design tokens, consistent with the other adapters. Given → that theme plugin owns the palette (e.g. `--theme starlight-theme-black`). The Starlight adapter's "Theme selection" section defines the resolution; ignored for other tools.
 
 ## Build
 

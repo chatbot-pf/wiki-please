@@ -2,14 +2,14 @@
 description: Generate a GitHub Actions workflow to deploy the wiki site (VitePress, Nextra, Astro Starlight, …) to GitHub Pages, parameterized from the chosen adapter's manifest
 ---
 
-# Deep Wiki: Deploy to GitHub Pages
+# Memex: Deploy to GitHub Pages
 
 Generate a `.github/workflows/deploy-wiki.yml` GitHub Actions workflow that builds and deploys the wiki to GitHub Pages. The workflow is **parameterized from the chosen adapter's manifest** (in `wiki-site-core`) — no tool-specific value is hardcoded.
 
 ## Step 1: Check Prerequisites & Resolve Tool
 
 1. **Verify wiki exists**: Check that `wiki/` and `wiki/package.json` exist.
-   - If not, tell the user: _"Run `/deep-wiki:build` first to scaffold the site."_
+   - If not, tell the user: _"Run `/memex:build` first to scaffold the site."_
 2. **Resolve the target tool** (same order as `build`): a `--tool <name>` argument, else the **default `vitepress`**. Load the adapter at `skills/wiki-site-core/references/adapters/<tool>.md` and read its **manifest**:
    - `build_cmd` — the build command (`npm run build` for vitepress, `next build` for nextra, `astro build` for starlight)
    - `output_dir` — artifact directory relative to `wiki/` (`.vitepress/dist` for vitepress, `out` for nextra, `dist` for starlight)

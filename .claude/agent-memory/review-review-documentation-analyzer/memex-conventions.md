@@ -1,11 +1,11 @@
 ---
-name: deep-wiki-conventions
-description: deep-wiki plugin documentation conventions — thin commands, skill delegation, reference file patterns, README accuracy
+name: memex-conventions
+description: memex plugin documentation conventions — thin commands, skill delegation, reference file patterns, README accuracy
 metadata:
   type: project
 ---
 
-# deep-wiki Documentation Conventions
+# memex Documentation Conventions
 
 ## Architecture (post-refactor on this branch)
 - `commands/*.md` are thin entrypoints with `disable-model-invocation: true`

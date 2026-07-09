@@ -3,7 +3,7 @@ description: Generate a structured changelog from recent git commits, categorize
 disable-model-invocation: true
 ---
 
-# Deep Wiki: Changelog Generation
+# Memex: Changelog Generation
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The full procedure lives in the `wiki-changelog` skill, which is the single source of truth and the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 
