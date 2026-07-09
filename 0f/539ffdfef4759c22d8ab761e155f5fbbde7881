@@ -1,0 +1,107 @@
+.please/docs/knowledge/product.md
+  s_c799e4a6906d24::t_f4c43540aa739c 5
+  s_c799e4a6906d24::t_3ce28d294b5813 7
+.please/docs/tracks/completed/multi-tool-wiki-packaging-20260624/spec.md
+  s_c799e4a6906d24::t_63e447a1513c40 9,29,37,54
+agents/wiki-architect.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+.claude-plugin/plugin.json
+  s_c799e4a6906d24::t_6e0cbb665cd39c 2
+  s_c799e4a6906d24::t_a62b6c7ef9854a 10-11
+  s_c799e4a6906d24::t_5098ea7ca55cc8 3
+commands/llms.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+skills/wiki-site-core/SKILL.md
+  s_c799e4a6906d24::t_5026ca437184a8 20,48
+CLAUDE.md
+  s_c799e4a6906d24::t_5026ca437184a8 1
+skills/wiki-vitepress/references/vitepress-build.md
+  s_c799e4a6906d24::t_5026ca437184a8 7
+.claude/agent-memory/review-review-code-reviewer/MEMORY.md
+  s_c799e4a6906d24::t_60145cbd4e84d4 3
+skills/wiki-architect/SKILL.md
+  s_c799e4a6906d24::t_5026ca437184a8 115
+.claude/agent-memory/review-review-documentation-analyzer/memex-conventions.md
+  s_c799e4a6906d24::t_60145cbd4e84d4 1-41
+CHANGELOG.md
+  s_c799e4a6906d24::t_63e447a1513c40 3,8,10,15-17,22
+commands/catalogue.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+skills/wiki-onboarding/SKILL.md
+  s_c799e4a6906d24::t_5026ca437184a8 29
+.please/docs/knowledge/workflow.md
+  s_c799e4a6906d24::t_5026ca437184a8 19
+docs/brainstorms/2026-06-24-multi-tool-wiki-packaging-requirements.md
+  s_c799e4a6906d24::t_63e447a1513c40 61,77
+release-please-config.json
+  s_c799e4a6906d24::t_5026ca437184a8 8
+commands/generate.md
+  s_c799e4a6906d24::t_5026ca437184a8 5,103
+commands/deploy.md
+  s_c799e4a6906d24::t_5026ca437184a8 5,12
+commands/agents.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+commands/build.md
+  s_c799e4a6906d24::t_5026ca437184a8 6,21
+README.md
+  s_c799e4a6906d24::t_810ea9f88a3414 31-43,79,82,85,88,91,94,97,100,103,106,180
+  s_c799e4a6906d24::t_3a4faccb092d25 24
+  s_c799e4a6906d24::t_50abdf3d5087a5 1
+  s_c799e4a6906d24::t_5cc01e3776f829 9
+  s_c799e4a6906d24::t_95ae570d95061d 177
+  s_c799e4a6906d24::t_7138a2894b8bd0 237
+  s_c799e4a6906d24::t_66e5587c4ddb29 18,76
+  s_c799e4a6906d24::t_08a7bb5cdf13c0 5
+commands/research.md
+  s_c799e4a6906d24::t_5026ca437184a8 7
+.claude/agent-memory/review-review-documentation-analyzer/MEMORY.md
+  s_c799e4a6906d24::t_60145cbd4e84d4 3
+commands/ado.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+skills/wiki-site-core/references/adapters/starlight.md
+  s_c799e4a6906d24::t_5026ca437184a8 40
+docs/ideation/2026-06-24-doc-site-tools-ideation.html
+  s_c799e4a6906d24::t_63e447a1513c40 103,119-121,135,301,378
+commands/page.md
+  s_c799e4a6906d24::t_5026ca437184a8 7
+commands/onboard.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+commands/crisp.md
+  s_c799e4a6906d24::t_5026ca437184a8 5,7,143,197
+skills/wiki-vitepress/SKILL.md
+  s_c799e4a6906d24::t_5026ca437184a8 18,21
+agents/wiki-writer.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+commands/ask.md
+  s_c799e4a6906d24::t_5026ca437184a8 7
+agents/wiki-researcher.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+commands/changelog.md
+  s_c799e4a6906d24::t_5026ca437184a8 6
+.please/docs/knowledge/tech-stack.md
+  s_c799e4a6906d24::t_5026ca437184a8 5,8,12,23,28
+skills/wiki-site-core/references/adapters/vitepress.md
+  s_c799e4a6906d24::t_5026ca437184a8 5
+.claude/agent-memory/review-review-code-reviewer/command-skill-pairing.md
+  s_c799e4a6906d24::t_60145cbd4e84d4 3,8
+skills/wiki-agents-md/SKILL.md
+  s_c799e4a6906d24::t_5026ca437184a8 48
+skills/wiki-llms-txt/SKILL.md
+  s_c799e4a6906d24::t_5026ca437184a8 110,112,127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "0f539ffdfef4759c22d8ab761e155f5fbbde7881",
+  "prompts": {},
+  "sessions": {
+    "s_c799e4a6906d24": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7e3f9d99-7250-4ece-99fa-0900ea5081ac",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Minsu Lee <minsu.lee@passionfactory.ai>"
+    }
+  }
+}
