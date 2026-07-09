@@ -1,7 +1,7 @@
 {
   "name": "memex",
   "description": "AI-powered wiki generator for code repositories. Generates comprehensive, Mermaid-rich documentation with dark-mode VitePress sites, onboarding guides, deep research, and source citations. Inspired by OpenDeepWiki, deepwiki-open, and openwiki (langchain-ai, vercel-labs).",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "author": {
     "name": "Minsu Lee",
     "email": "minsu.lee@passionfactory.ai",

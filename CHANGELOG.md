@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.0](https://github.com/chatbot-pf/deep-wiki/compare/v2.4.0...v2.5.0) (2026-07-09)
+
+
+### Features
+
+* rename plugin deep-wiki → memex ([0f539ff](https://github.com/chatbot-pf/deep-wiki/commit/0f539ffdfef4759c22d8ab761e155f5fbbde7881))
+
 ## [2.4.0](https://github.com/chatbot-pf/memex/compare/v2.3.0...v2.4.0) (2026-07-02)
 
 
