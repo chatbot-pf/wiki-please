@@ -1,5 +1,5 @@
 {
-  "name": "memex",
+  "name": "wiki-please",
   "description": "AI-powered wiki generator for code repositories. Generates comprehensive, Mermaid-rich documentation with dark-mode VitePress sites, onboarding guides, deep research, and source citations. Inspired by OpenDeepWiki, deepwiki-open, and openwiki (langchain-ai, vercel-labs).",
   "version": "2.5.0",
   "author": {
@@ -7,7 +7,7 @@
     "email": "minsu.lee@passionfactory.ai",
     "url": "https://github.com/amondnet"
   },
-  "homepage": "https://github.com/chatbot-pf/memex",
-  "repository": "https://github.com/chatbot-pf/memex",
+  "homepage": "https://github.com/chatbot-pf/wiki-please",
+  "repository": "https://github.com/chatbot-pf/wiki-please",
   "license": "MIT"
 }

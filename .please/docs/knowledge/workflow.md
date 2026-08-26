@@ -16,7 +16,7 @@ This is a prompt/Markdown plugin, so "tests" are validation passes rather than a
 
 - **Skill/command coherence.** A command's behavior lives in its skill/reference; entrypoints stay thin. Cross-runtime behavior stays in the skill, not the command.
 - **Generated-site smoke build.** For packaging changes, the acceptance bar is that a representative wiki builds into a valid static site with Mermaid rendering in dark mode and intact source citations (`cd wiki && npm install && npm run build`). For multi-tool work, every supported adapter must pass this on the same fixture.
-- **No regressions to existing output.** VitePress `/memex:build` output stays behavior-identical unless a change explicitly targets it.
+- **No regressions to existing output.** VitePress `/wiki-please:build` output stays behavior-identical unless a change explicitly targets it.
 - **Citations preserved.** Generated content keeps `file:line` source links.
 
 ## Commit convention

@@ -26,7 +26,7 @@ Before generating any guides, you MUST determine the source repository context:
 ## When to Activate
 
 - User asks for onboarding docs or getting-started guides
-- User runs `/memex:onboard` command
+- User runs `/wiki-please:onboard` command
 - User wants to help new team members understand a codebase
 
 ## Output Structure

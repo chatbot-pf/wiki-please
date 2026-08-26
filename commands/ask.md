@@ -4,7 +4,7 @@ argument-hint: [question]
 disable-model-invocation: true
 ---
 
-# Memex: Repository Q&A
+# Wiki Please: Repository Q&A
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The full procedure lives in the `wiki-qa` skill, which is the single source of truth and the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 

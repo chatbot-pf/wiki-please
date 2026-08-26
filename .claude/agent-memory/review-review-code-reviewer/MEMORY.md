@@ -1,3 +1,3 @@
 # Memory Index
 
-- [memex command-skill pairing](command-skill-pairing.md) — convention: skills are source of truth, commands are thin aliases
+- [wiki-please command-skill pairing](command-skill-pairing.md) — convention: skills are source of truth, commands are thin aliases

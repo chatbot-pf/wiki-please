@@ -1,4 +1,4 @@
-# 🧠 Memex
+# 🧠 Wiki Please
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
@@ -15,32 +15,32 @@ Generate comprehensive, structured, Mermaid-rich documentation wikis for any cod
 ```bash
 # Inside Claude Code, run these slash commands:
 /plugin marketplace add pleaseai/claude-code-plugins
-/plugin install memex@pleaseai
+/plugin install wiki-please@pleaseai
 ```
 
 ### From a local directory
 
 ```bash
-claude --plugin-dir ./memex
+claude --plugin-dir ./wiki-please
 ```
 
 ## Commands
 
 | Command | Description |
 |---------|-------------|
-| `/memex:generate` | Generate a complete wiki — catalogue + all pages + onboarding guides + VitePress site |
-| `/memex:crisp` | Fast wiki generation — concise, parallelized, rate-limit-friendly. 5–8 pages, no build step |
-| `/memex:catalogue` | Generate only the hierarchical wiki structure as JSON |
-| `/memex:page <topic>` | Generate a single wiki page with dark-mode Mermaid diagrams |
-| `/memex:changelog` | Generate a structured changelog from git commits |
-| `/memex:research <topic>` | Multi-turn deep investigation with evidence-based analysis |
-| `/memex:ask <question>` | Ask a question about the repository |
-| `/memex:onboard` | Generate 4 audience-tailored onboarding guides (Contributor, Staff Engineer, Executive, PM) |
-| `/memex:agents` | Generate `AGENTS.md` files for pertinent folders (only where missing) |
-| `/memex:llms` | Generate `llms.txt` and `llms-full.txt` for LLM-friendly project access |
-| `/memex:ado` | Generate a Node.js script to convert wiki to Azure DevOps Wiki-compatible format |
-| `/memex:build` | Package generated wiki as a static site (VitePress, Nextra, Astro Starlight, …) via the `wiki-site-core` adapter contract; `--tool` selects the generator (default VitePress) |
-| `/memex:deploy` | Generate GitHub Actions workflow to deploy wiki to GitHub Pages |
+| `/wiki-please:generate` | Generate a complete wiki — catalogue + all pages + onboarding guides + VitePress site |
+| `/wiki-please:crisp` | Fast wiki generation — concise, parallelized, rate-limit-friendly. 5–8 pages, no build step |
+| `/wiki-please:catalogue` | Generate only the hierarchical wiki structure as JSON |
+| `/wiki-please:page <topic>` | Generate a single wiki page with dark-mode Mermaid diagrams |
+| `/wiki-please:changelog` | Generate a structured changelog from git commits |
+| `/wiki-please:research <topic>` | Multi-turn deep investigation with evidence-based analysis |
+| `/wiki-please:ask <question>` | Ask a question about the repository |
+| `/wiki-please:onboard` | Generate 4 audience-tailored onboarding guides (Contributor, Staff Engineer, Executive, PM) |
+| `/wiki-please:agents` | Generate `AGENTS.md` files for pertinent folders (only where missing) |
+| `/wiki-please:llms` | Generate `llms.txt` and `llms-full.txt` for LLM-friendly project access |
+| `/wiki-please:ado` | Generate a Node.js script to convert wiki to Azure DevOps Wiki-compatible format |
+| `/wiki-please:build` | Package generated wiki as a static site (VitePress, Nextra, Astro Starlight, …) via the `wiki-site-core` adapter contract; `--tool` selects the generator (default VitePress) |
+| `/wiki-please:deploy` | Generate GitHub Actions workflow to deploy wiki to GitHub Pages |
 
 ## Agents
 
@@ -73,37 +73,37 @@ View available agents: `/agents`
 ```bash
 # Install the plugin (slash command inside Claude Code)
 /plugin marketplace add pleaseai/claude-code-plugins
-/plugin install memex@pleaseai
+/plugin install wiki-please@pleaseai
 
 # Generate a full wiki with onboarding guides and VitePress site
-/memex:generate
+/wiki-please:generate
 
 # Fast wiki — concise, parallelized, avoids rate limits
-/memex:crisp
+/wiki-please:crisp
 
 # Just the structure
-/memex:catalogue
+/wiki-please:catalogue
 
 # Single page with dark-mode diagrams
-/memex:page Authentication System
+/wiki-please:page Authentication System
 
 # Generate onboarding guides
-/memex:onboard
+/wiki-please:onboard
 
 # Build VitePress dark-theme site
-/memex:build
+/wiki-please:build
 
 # Research a topic (evidence-based, 5 iterations)
-/memex:research How does the caching layer work?
+/wiki-please:research How does the caching layer work?
 
 # Ask a question
-/memex:ask What database migrations exist?
+/wiki-please:ask What database migrations exist?
 
 # Generate llms.txt for LLM-friendly access
-/memex:llms
+/wiki-please:llms
 
 # Deploy wiki to GitHub Pages (optional)
-/memex:deploy
+/wiki-please:deploy
 ```
 
 ## How It Works
@@ -174,10 +174,10 @@ The generated output is designed to be discoverable by coding agents using the [
 ## Plugin Structure
 
 ```
-memex/
+wiki-please/
 ├── .claude-plugin/
 │   └── plugin.json          # Plugin manifest (name, version, description)
-├── commands/                 # Slash commands (/memex:*)
+├── commands/                 # Slash commands (/wiki-please:*)
 │   ├── generate.md          # Full wiki generation pipeline
 │   ├── crisp.md             # Fast, concise wiki (rate-limit-friendly)
 │   ├── catalogue.md         # Wiki structure as JSON
