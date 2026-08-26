@@ -1,0 +1,97 @@
+.claude-plugin/plugin.json
+  s_daae1fb328a460::t_edaf70e5fd2d23 2,10-11
+.claude/agent-memory/review-review-code-reviewer/MEMORY.md
+  s_2061cb51b0ef54::t_583f2b03230c7a 3
+.claude/agent-memory/review-review-code-reviewer/command-skill-pairing.md
+  s_2061cb51b0ef54::t_bdf085571f455e 3,8
+.claude/agent-memory/review-review-documentation-analyzer/MEMORY.md
+  s_2061cb51b0ef54::t_95e3c12e2340cd 3
+.claude/agent-memory/review-review-documentation-analyzer/wiki-please-conventions.md
+  s_2061cb51b0ef54::t_22bab4eb49790c 2-3,8
+.please/docs/knowledge/product.md
+  s_daae1fb328a460::t_9f8061e6e81015 5
+.please/docs/knowledge/tech-stack.md
+  s_daae1fb328a460::t_b51e2dbfef61c7 5,8,12,23,28
+.please/docs/knowledge/workflow.md
+  s_daae1fb328a460::t_48eabb8902a979 19
+CLAUDE.md
+  s_daae1fb328a460::t_f84e8871747fb5 1
+README.md
+  s_daae1fb328a460::t_1fd5cc59460321 1,18,24,31-43,76,79,82,85,88,91,94,97,100,103,106,177,180
+agents/wiki-architect.md
+  s_daae1fb328a460::t_04e22ffca08e2f 6
+agents/wiki-researcher.md
+  s_daae1fb328a460::t_b6204a91b56981 6
+agents/wiki-writer.md
+  s_daae1fb328a460::t_fe2f1c5c1a45df 6
+commands/ado.md
+  s_daae1fb328a460::t_892e9555d7cc01 6
+commands/agents.md
+  s_daae1fb328a460::t_b6acc82d4c1159 6
+commands/ask.md
+  s_daae1fb328a460::t_f40f52c070aa9d 7
+commands/build.md
+  s_daae1fb328a460::t_abd9ec86e3aa06 6,21
+commands/catalogue.md
+  s_daae1fb328a460::t_1830b5d6dd21e1 6
+commands/changelog.md
+  s_daae1fb328a460::t_c18b8f61867b9a 6
+commands/crisp.md
+  s_daae1fb328a460::t_e2111e7a9957e4 5,7,143,197
+commands/deploy.md
+  s_daae1fb328a460::t_55042c7693bad7 5,12
+commands/generate.md
+  s_daae1fb328a460::t_9601717144ec6e 5,103
+commands/llms.md
+  s_daae1fb328a460::t_badf4e87c0a959 6
+commands/onboard.md
+  s_daae1fb328a460::t_d290f8ef10a152 6
+commands/page.md
+  s_daae1fb328a460::t_e7a7386b2228d7 7
+commands/research.md
+  s_daae1fb328a460::t_3514a21f0542c8 7
+release-please-config.json
+  s_daae1fb328a460::t_5ed8cf1d214d75 8
+skills/wiki-agents-md/SKILL.md
+  s_daae1fb328a460::t_401d5320db8b6c 48
+skills/wiki-architect/SKILL.md
+  s_daae1fb328a460::t_dbfcff7074347c 115
+skills/wiki-llms-txt/SKILL.md
+  s_daae1fb328a460::t_bc6c8a563f2ac1 110,112,127
+skills/wiki-onboarding/SKILL.md
+  s_daae1fb328a460::t_315df3872a0bf6 29
+skills/wiki-site-core/SKILL.md
+  s_daae1fb328a460::t_b17842456927bf 20,48
+skills/wiki-site-core/references/adapters/starlight.md
+  s_daae1fb328a460::t_210a3d06dd2655 40
+skills/wiki-site-core/references/adapters/vitepress.md
+  s_daae1fb328a460::t_34944f1c87cc39 5
+skills/wiki-vitepress/SKILL.md
+  s_daae1fb328a460::t_dce0fc6c571925 18,21
+skills/wiki-vitepress/references/vitepress-build.md
+  s_daae1fb328a460::t_d4aa7b03d46a36 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.23",
+  "base_commit_sha": "73e9ee482ba66c0e9e29b61c447ba9221bfe3b39",
+  "prompts": {},
+  "sessions": {
+    "s_2061cb51b0ef54": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "104d351e-6d78-4e4b-82a5-efd613d2a83d",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Minsu Lee <minsu.lee@passionfactory.ai>"
+    },
+    "s_daae1fb328a460": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d6a7f3d-7329-4ad0-82a6-e6e0461c6949",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Minsu Lee <minsu.lee@passionfactory.ai>"
+    }
+  }
+}
