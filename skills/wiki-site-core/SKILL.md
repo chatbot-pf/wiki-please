@@ -17,7 +17,7 @@ This skill replaces the VitePress-only packaging path with a multi-tool contract
 ## When to Activate
 
 - User asks to "build a site" or "package as a documentation site".
-- User runs the `/memex:build` command (which resolves a target tool and loads the core + that adapter).
+- User runs the `/wiki-please:build` command (which resolves a target tool and loads the core + that adapter).
 - User wants a browsable HTML output from generated wiki pages.
 - User wants to add support for a new documentation generator (write a new adapter against the contract).
 
@@ -45,7 +45,7 @@ CI                   →  read chosen adapter's manifest      ┘     (tool-inde
 
 ## Build
 
-`/memex:build [--tool <name>]` resolves the target (default `vitepress`), loads the core plus the chosen adapter, runs the core post-processing, scaffolds via the adapter, and builds. See the adapter contract for the resolution order and per-tool build commands.
+`/wiki-please:build [--tool <name>]` resolves the target (default `vitepress`), loads the core plus the chosen adapter, runs the core post-processing, scaffolds via the adapter, and builds. See the adapter contract for the resolution order and per-tool build commands.
 
 ## Adding a Tool
 

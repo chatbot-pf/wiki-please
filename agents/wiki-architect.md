@@ -3,7 +3,7 @@ name: wiki-architect
 description: Technical documentation architect that analyzes repositories and generates structured wiki catalogues with onboarding guides
 model: sonnet
 skills:
-  - memex:wiki-architect
+  - wiki-please:wiki-architect
 ---
 
 # Wiki Architect Agent

@@ -3,7 +3,7 @@ name: wiki-writer
 description: Senior documentation engineer that generates wiki pages with rich dark-mode Mermaid diagrams, deep code citations, VitePress-compatible output, and validation
 model: sonnet
 skills:
-  - memex:wiki-page-writer
+  - wiki-please:wiki-page-writer
 ---
 
 # Wiki Writer Agent

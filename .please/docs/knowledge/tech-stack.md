@@ -2,14 +2,14 @@
 
 ## This repository (the plugin)
 
-memex is an **Agent Skills plugin**, not a conventional build project. Its source artifacts are Markdown and JSON:
+wiki-please is an **Agent Skills plugin**, not a conventional build project. Its source artifacts are Markdown and JSON:
 
 - `skills/*/SKILL.md` (+ `references/*.md`) — auto-invoked skills; the portable source of truth.
-- `commands/*.md` — slash-command entrypoints (`/memex:*`) that delegate to skills.
+- `commands/*.md` — slash-command entrypoints (`/wiki-please:*`) that delegate to skills.
 - `agents/*.md` — custom agents (`wiki-architect`, `wiki-writer`, `wiki-researcher`).
 - `.claude-plugin/plugin.json` — plugin manifest (name, version, author).
 
-There is no compiler, no test runner, and no dependency manifest at the repo root. "Building" the plugin means authoring and validating the Markdown prompt architecture. Distribution is via the Agent Skills marketplace (`/plugin install memex@skills`).
+There is no compiler, no test runner, and no dependency manifest at the repo root. "Building" the plugin means authoring and validating the Markdown prompt architecture. Distribution is via the Agent Skills marketplace (`/plugin install wiki-please@skills`).
 
 ## Generated-site stack (the output, not this repo)
 
@@ -20,9 +20,9 @@ Packaging is **multi-tool** behind the `wiki-site-core` skill — a generator-ne
 - **VitePress 1.x** (reference adapter, full parity) on **Node 20** — `vitepress-plugin-mermaid`, `mermaid` 11.x, `medium-zoom`. Runtime Mermaid (three-layer dark fix + click-to-zoom SVG overlay + focus mode). Output `wiki/.vitepress/dist`. The authoritative build code stays in `skills/wiki-vitepress/references/vitepress-build.md` (unchanged).
 - **Nextra v4** (baseline parity) on **Node 22** — React/Next, native Mermaid via `@theguild/remark-mermaid`, MDX, static export to `wiki/out` + `.nojekyll`. Dark theme via shared design tokens; zoom/focus declared absent.
 
-`/memex:build --tool <name>` selects the generator (default VitePress). First follow-up adapter: **Starlight** (Astro, Mermaid via `astro-mermaid`). Further follow-ups: Docusaurus, Fumadocs, Docus.
+`/wiki-please:build --tool <name>` selects the generator (default VitePress). First follow-up adapter: **Starlight** (Astro, Mermaid via `astro-mermaid`). Further follow-ups: Docusaurus, Fumadocs, Docus.
 
 ## Tooling notes
 
 - The `please` plugin's own scripts run under **bun** (`bun run …`).
-- Git host: GitHub (`chatbot-pf/memex`). graphite (`gt`) is installed but the stacked-PR workflow is disabled.
+- Git host: GitHub (`chatbot-pf/wiki-please`). graphite (`gt`) is installed but the stacked-PR workflow is disabled.

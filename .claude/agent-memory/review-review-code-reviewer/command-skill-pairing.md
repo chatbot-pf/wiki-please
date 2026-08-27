@@ -1,11 +1,11 @@
 ---
 name: command-skill-pairing
-description: memex plugin convention — skills/*/SKILL.md is the single source of truth; commands/*.md are thin delegating aliases
+description: wiki-please plugin convention — skills/*/SKILL.md is the single source of truth; commands/*.md are thin delegating aliases
 metadata:
   type: project
 ---
 
-The memex plugin pairs each `commands/<x>.md` with a `skills/wiki-<x>/SKILL.md`.
+The wiki-please plugin pairs each `commands/<x>.md` with a `skills/wiki-<x>/SKILL.md`.
 
 **Convention:**
 - Skills hold all substantive procedure and carry frontmatter `user-invocable: false`. Required frontmatter: `name`, `description` (both present across all skills).

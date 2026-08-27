@@ -112,4 +112,4 @@ JSON code block following the catalogue schema with `items[].children[]` structu
 
 Component analysis in Deep Dive prompts should cover classes, services, controllers, their dependencies, and design patterns (Repository, Factory, Strategy, Observer).
 
-**Catalogue-only mode:** when asked for only the structure/table of contents (e.g. via `/memex:catalogue`), output the JSON catalogue only and do not generate page content.
+**Catalogue-only mode:** when asked for only the structure/table of contents (e.g. via `/wiki-please:catalogue`), output the JSON catalogue only and do not generate page content.

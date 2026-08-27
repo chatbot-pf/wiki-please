@@ -4,7 +4,7 @@ Complete implementation reference for packaging generated wiki Markdown into a V
 
 ## Prerequisites
 
-The wiki markdown files should already exist (from `/memex:generate` or manual creation). The build scaffolds the VitePress project around them.
+The wiki markdown files should already exist (from `/wiki-please:generate` or manual creation). The build scaffolds the VitePress project around them.
 
 ## Step 1: Scaffold VitePress Project
 

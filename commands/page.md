@@ -4,7 +4,7 @@ argument-hint: [topic] [optional file paths]
 disable-model-invocation: true
 ---
 
-# Memex: Single Page Generation
+# Wiki Please: Single Page Generation
 
 > **Note (Claude Code only):** This command is a thin entrypoint. The full procedure lives in the `wiki-page-writer` skill, which is the single source of truth and the portable unit that also works in GitHub Copilot CLI, Codex, Antigravity, and other Agent Skills runtimes.
 

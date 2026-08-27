@@ -15,10 +15,10 @@ Packaging is now multi-tool. The generator-neutral logic and the per-tool adapte
 ## When to Activate
 
 - User asks to "build a site" or "package as VitePress".
-- User runs `/memex:build` (with no `--tool`, or `--tool vitepress`).
+- User runs `/wiki-please:build` (with no `--tool`, or `--tool vitepress`).
 - User wants a browsable VitePress HTML output from generated wiki pages.
 
-For other generators (e.g. `--tool nextra`), `/memex:build` loads `wiki-site-core` + the requested adapter directly.
+For other generators (e.g. `--tool nextra`), `/wiki-please:build` loads `wiki-site-core` + the requested adapter directly.
 
 ## Where the procedure lives
 
