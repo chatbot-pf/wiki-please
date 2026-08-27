@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.0](https://github.com/chatbot-pf/wiki-please/compare/v2.5.0...v3.0.0) (2026-08-27)
+
+
+### ⚠ BREAKING CHANGES
+
+* memex를 wiki-please로 개명한다 (reference-please#24) ([#14](https://github.com/chatbot-pf/wiki-please/issues/14))
+
+### Features
+
+* memex를 wiki-please로 개명한다 (reference-please[#24](https://github.com/chatbot-pf/wiki-please/issues/24)) ([#14](https://github.com/chatbot-pf/wiki-please/issues/14)) ([ba6e803](https://github.com/chatbot-pf/wiki-please/commit/ba6e803b37cc40528d6a7fe9158770b456ff5b4e))
+
 ## [2.5.0](https://github.com/chatbot-pf/deep-wiki/compare/v2.4.0...v2.5.0) (2026-07-09)
 
 
